@@ -1,0 +1,31 @@
+cabal-version:      3.0
+name:               dungeon
+version:            0.1.0.0
+-- synopsis:
+-- description:
+license:            MIT
+license-file:       LICENSE
+author:             mariovergara12
+maintainer:         marioavergara322@gmail.com
+-- copyright:
+category:           Game
+build-type:         Simple
+extra-doc-files:    CHANGELOG.md
+-- extra-source-files:
+
+common warnings
+    ghc-options: -Wall
+
+executable dungeon
+    import:           warnings
+    main-is:          Main.hs
+    -- other-modules:
+    -- other-extensions:
+    build-depends:    base ^>=4.21.0.0,
+                      random,
+                      aeson,
+                      bytestring,
+                      text,
+                      containers
+    hs-source-dirs:   haskell_app
+    default-language: Haskell2010

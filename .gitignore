@@ -1,0 +1,27 @@
+# Haskell
+/dist
+dist-newstyle/
+*.hi
+*.o
+*.dyn_o
+*.dyn_hi
+*.exe
+
+# C++
+*.o
+*.d
+*.exe
+cpp_engine/dungeon
+
+# OCaml
+_build/
+*.cmo
+*.cmi
+*.cmx
+*.cma
+*.cmxa
+
+# General
+bin/
+*.log
+*DS_Store
